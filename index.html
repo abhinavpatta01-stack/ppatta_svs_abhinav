@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Abhinav Patta | Engineer &amp; Founder</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <div id="pb"></div>
+    <div class="cur-ring" id="cr"></div>
+    <nav>
+      <div class="wrap">
+        <a class="logo serif" href="#home">Abhinav</a>
+        <ul>
+          <li><a data-v="home" href="#home">Home</a></li>
+          <li><a data-v="work" href="#work">Work</a></li>
+          <li><a data-v="about" href="#about">About</a></li>
+          <li><a data-v="journey" href="#journey">Journey</a></li>
+          <li><a data-v="contact" href="#contact">Contact</a></li>
+          <li>
+            <button id="mode" aria-label="Switch between day and night mode" title="Day / night">☾</button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <div id="home" class="view">
+        <header class="hero">
+          <div class="gr" id="gr"></div>
+          <div class="meteors" id="met"></div>
+          <div class="scrim"></div>
+          <div class="wrap">
+            <div>
+              <p class="eyebrow">Hyderabad &middot; Mechanical Engineering &middot; Founder of NOVELLEYX</p>
+              <h1 class="serif">I’m Abhinav. I build things with <em>AI, code</em> and CAD.</h1>
+              <p class="lead">
+                I’m a third-year engineering student who likes taking an idea all the way to something people
+                can use. I run a small studio on the side, and I’m looking for an internship where I can keep
+                building with a good team.
+              </p>
+              <div class="btns">
+                <a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Say hello</a>
+              </div>
+              <p class="now">I like building <span id="rot">AI automations</span></p>
+              <div class="hero-links">
+                <a href="mailto:abhinav.patta01@gmail.com">Email</a
+                ><a href="https://wa.me/917075853225" target="_blank" rel="noopener">WhatsApp</a
+                ><a
+                  href="https://www.instagram.com/patta_svs_abhinav?gwpx=MWpjMnZqaXBmeWVpcA=="
+                  target="_blank"
+                  rel="noopener"
+                  >Instagram</a
+                ><a href="https://github.com/abhinavpatta01-stack" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+            <div class="portrait"><img src="assets/photo.jpg" alt="Portrait of Abhinav Patta" /></div>
+          </div>
+        </header>
+        <div class="tick">
+          <div id="tk">
+            <span>ChatGPT</span><span>✦</span><span>Claude</span><span>✦</span><span>Gemini</span
+            ><span>✦</span><span>Ollama</span><span>✦</span><span>Node.js</span><span>✦</span
+            ><span>Python</span><span>✦</span><span>TypeScript</span><span>✦</span><span>Fusion 360</span
+            ><span>✦</span><span>CATIA</span><span>✦</span><span>ESP32</span><span>✦</span><span>Arduino</span
+            ><span>✦</span>
+          </div>
+        </div>
+        <section class="pad">
+          <div class="wrap">
+            <p class="k rv">What drives me</p>
+            <p class="quote serif rv">“Building things. Building skills. Building myself.”</p>
+          </div>
+        </section>
+        <section class="pad" style="padding-top: 0">
+          <div class="wrap">
+            <p class="k">Lately</p>
+            <div class="row rv">
+              <span class="n serif">01</span>
+              <div>
+                <h3>A QR system that runs college events</h3>
+                <p>Registration, check-in and certificates in one pipeline that costs nothing to run.</p>
+              </div>
+            </div>
+            <div class="row rv">
+              <span class="n serif">02</span>
+              <div>
+                <h3>A platform that sorts student projects by SDG</h3>
+                <p>Built for my college, with its own scoring engine so it needs no paid API.</p>
+              </div>
+            </div>
+            <div class="row rv">
+              <span class="n serif">03</span>
+              <div>
+                <h3>A crash-alert device on an ESP32</h3>
+                <p>It sends the GPS location by SMS the moment it detects an impact.</p>
+              </div>
+            </div>
+            <p style="margin-top: 26px">
+              <a href="#work" style="border-bottom: 1px solid var(--acc)">All projects →</a>
+            </p>
+          </div>
+        </section>
+        <section class="pad" style="padding-top: 0">
+          <div class="wrap">
+            <p class="k rv">How I work</p>
+            <div class="steps rv" id="steps">
+              <div class="st act">
+                <span class="n serif">01</span>
+                <h3 class="serif">Think</h3>
+                <p>
+                  Start with the real problem and find the simplest way to solve it before touching any tools.
+                </p>
+              </div>
+              <div class="st">
+                <span class="n serif">02</span>
+                <h3 class="serif">Build</h3>
+                <p>Use AI, code and CAD to get a working version quickly, then test it properly.</p>
+              </div>
+              <div class="st">
+                <span class="n serif">03</span>
+                <h3 class="serif">Ship</h3>
+                <p>Put it in front of real people, listen, and keep improving it.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="pad" style="padding-top: 0">
+          <div class="wrap">
+            <div class="band rv">
+              <h2 class="serif rv">Have something in mind?</h2>
+              <p>Message me wherever is easiest. I read everything.</p>
+              <div class="btns">
+                <a class="btn fill" href="mailto:abhinav.patta01@gmail.com?subject=Hello%20Abhinav"
+                  >Email me</a
+                ><a
+                  class="btn"
+                  href="https://wa.me/917075853225?text=Hi%20Abhinav%2C%20I%20saw%20your%20portfolio."
+                  target="_blank"
+                  rel="noopener"
+                  >WhatsApp</a
+                ><a
+                  class="btn"
+                  href="https://www.instagram.com/patta_svs_abhinav?gwpx=MWpjMnZqaXBmeWVpcA=="
+                  target="_blank"
+                  rel="noopener"
+                  >Instagram</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="work" class="view">
+        <section class="pad">
+          <div class="wrap">
+            <p class="k">Selected work</p>
+            <h2 class="serif rv">Things I’ve made</h2>
+            <div class="fchips rv" id="fc">
+              <button class="on" data-f="all">All</button><button data-f="web">Web &amp; AI</button
+              ><button data-f="hw">Hardware</button><button data-f="cad">CAD</button>
+            </div>
+            <div class="row rv" data-c="web">
+              <span class="n serif">0</span>
+              <div>
+                <h3>Email image engine for PRO SPA</h3>
+                <div class="meta">Built under NOVELLEYX &middot; Client project</div>
+                <p>
+                  An email image engine made for PRO SPA and published on GitHub Pages, so it can be opened
+                  and used straight from the browser.
+                </p>
+                <div class="tags"><span>HTML</span><span>JavaScript</span><span>GitHub Pages</span></div>
+                <a
+                  class="live"
+                  href="https://abhinavpatta01-stack.github.io/NOVELLEYX-email-engine-for-PRO-SPA/"
+                  target="_blank"
+                  rel="noopener"
+                  >Open live project ↗</a
+                >
+              </div>
+            </div>
+            <div class="row rv" data-c="web ai">
+              <span class="n serif">0</span>
+              <div>
+                <h3>AI-Powered SDG Project Management Platform</h3>
+                <div class="meta">Lead developer &amp; architect &middot; Jul – Aug 2026</div>
+                <p>
+                  A portal for students, faculty, HODs, deans and admins. It sorts academic projects by
+                  Sustainable Development Goal and writes structured reports, using a local keyword-scoring
+                  engine so there are no API costs. Deployed for institutional review.
+                </p>
+                <div class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+              </div>
+            </div>
+            <div class="row rv" data-c="web">
+              <span class="n serif">0</span>
+              <div>
+                <h3>QR Event Registration &amp; Certificate System</h3>
+                <div class="meta">Full-stack developer &middot; Dec 2026</div>
+                <p>
+                  Replaced slow manual check-ins at workshops and hackathons. Students register, scan a QR
+                  code at the door and get a certificate straight away. It runs at zero cost.
+                </p>
+                <div class="tags">
+                  <span>Node.js</span><span>Google Apps Script</span><span>Google Sheets</span>
+                </div>
+              </div>
+            </div>
+            <div class="row rv" data-c="hw">
+              <span class="n serif">0</span>
+              <div>
+                <h3>Novelleyx Guard</h3>
+                <div class="meta">Hardware &amp; dashboard developer &middot; Apr – Jun 2026</div>
+                <p>
+                  A vehicle accident detector. On impact it grabs the GPS position and sends a GSM alert, and
+                  a live web dashboard shows what’s happening. A working prototype.
+                </p>
+                <div class="tags">
+                  <span>ESP32</span><span>GPS</span><span>GSM</span><span>Web dashboard</span>
+                </div>
+              </div>
+            </div>
+            <div class="row rv" data-c="hw">
+              <span class="n serif">0</span>
+              <div>
+                <h3>PRE-FLO stormwater system</h3>
+                <div class="meta">Team lead &amp; system architect &middot; Oct 2026</div>
+                <p>
+                  A solar-powered “water battery” that reads forecasts and local sensors, then empties its
+                  storage before heavy rain. A passive mechanical float is the fail-safe. Designed for 50–100
+                  L in about 1.2 × 0.7 × 0.8 m.
+                </p>
+                <div class="tags">
+                  <span>ESP32</span><span>Sensors</span><span>Solar</span><span>CAD</span>
+                </div>
+              </div>
+            </div>
+            <div class="row rv" data-c="hw cad">
+              <span class="n serif">0</span>
+              <div>
+                <h3>Mechanical &amp; hardware prototypes</h3>
+                <div class="meta">CAD designer &amp; prototype lead &middot; 2025 – 2026</div>
+                <p>
+                  A high-suction Arduino vacuum cleaner, a CAD model for a 150 kg flood rescue stretcher mat,
+                  and a concept for an earthquake-resistant IoT dialysis unit.
+                </p>
+                <div class="tags">
+                  <span>Fusion 360</span><span>CATIA</span><span>AutoCAD</span><span>Arduino</span>
+                </div>
+              </div>
+            </div>
+            <div class="row rv" data-c="web">
+              <span class="n serif">0</span>
+              <div>
+                <h3>Websites for NOVELLEYX and clients</h3>
+                <div class="meta">2026</div>
+                <p>
+                  Client and portfolio sites, including a prototype for Nandini Enterprises, hosted on static
+                  and serverless platforms.
+                </p>
+                <div class="tags"><span>Vercel</span><span>GitHub Pages</span></div>
+              </div>
+            </div>
+            <p class="rv" style="margin-top: 30px">
+              <a class="live" href="https://github.com/abhinavpatta01-stack" target="_blank" rel="noopener"
+                >More on GitHub ↗</a
+              >
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <div id="about" class="view">
+        <section class="pad">
+          <div class="wrap">
+            <p class="k">About</p>
+            <h2 class="serif rv">Engineer by training, builder by habit</h2>
+            <p class="lead" style="text-shadow: none; max-width: 680px">
+              I study mechanical engineering at MLRITM in Hyderabad, but most of my learning happens by
+              building. In 2026 I started NOVELLEYX, a small studio for web, AI automation and engineering
+              projects. I use the leading AI models every day to move faster, and I enjoy the physical side
+              too: CAD, sensors and prototypes.
+            </p>
+            <div class="cols" style="margin-top: 56px">
+              <div>
+                <h3>AI &amp; automation</h3>
+                <p>
+                  ChatGPT, Claude, Gemini and other top models, AI-assisted development, prompt engineering,
+                  workflow and WhatsApp automation, local LLMs with Ollama, LLM API integration.
+                </p>
+              </div>
+              <div>
+                <h3>Web &amp; software</h3>
+                <p>
+                  HTML, CSS, JavaScript, TypeScript, Node.js, Python, Tailwind CSS, Chart.js, REST APIs and
+                  JSON, Google Apps Script, MongoDB Atlas, SQL, Git and GitHub, Vercel, Netlify.
+                </p>
+              </div>
+              <div>
+                <h3>CAD &amp; mechanical</h3>
+                <p>
+                  AutoCAD, Fusion 360, CATIA, 3D printing, rapid prototyping, machine tools, tensile and
+                  pressure testing.
+                </p>
+              </div>
+              <div>
+                <h3>Design &amp; media</h3>
+                <p>Blender, Adobe Creative Cloud, DaVinci Resolve, Canva, Filmora.</p>
+              </div>
+            </div>
+            <div class="cols" style="margin-top: 64px">
+              <div>
+                <h3>Experience</h3>
+                <div class="item rv">
+                  <b>Founder &amp; CEO, NOVELLEYX</b
+                  ><span
+                    >Jan 2026 – now. A digital agency and engineering studio: web, AI automation, SEO,
+                    portfolios.</span
+                  >
+                </div>
+                <div class="item rv">
+                  <b>Class Representative, Mechanical Engineering</b
+                  ><span>2024 – now. Liaison between students, faculty and the department.</span>
+                </div>
+                <div class="item rv">
+                  <b>Founder, Zennova Esports &amp; Zen Biomedical</b
+                  ><span>2025 – now. Community and team management, plus early biomedical prototypes.</span>
+                </div>
+              </div>
+              <div>
+                <h3>Education</h3>
+                <div class="item rv">
+                  <b>B.Tech, Mechanical Engineering</b
+                  ><span>MLRITM, Hyderabad &middot; 2024 – 2028 &middot; 3rd year</span>
+                </div>
+                <div class="item rv">
+                  <b>Class XII</b><span>Excellence Junior College &middot; 2022 – 2024</span>
+                </div>
+                <div class="item rv">
+                  <b>Class X, CBSE</b><span>Tatva Global School &middot; 2021 – 2022 &middot; 75.2%</span>
+                </div>
+              </div>
+              <div>
+                <h3>Certificates</h3>
+                <ul>
+                  <li>Fundamentals of Manufacturing Processes, NPTEL</li>
+                  <li>Cloud Computing Fundamentals, AWS Training &amp; Certification</li>
+                  <li>Daily Conversational English, Cursa</li>
+                </ul>
+                <h3 style="margin-top: 26px">Activities</h3>
+                <ul>
+                  <li>Team leader, Smart India Hackathon and SAE/BAJA (MLRITM AutoForge)</li>
+                  <li>Participant, India Design Week 2026</li>
+                  <li>GDG on Campus organizer applicant</li>
+                </ul>
+                <h3 style="margin-top: 26px">Languages</h3>
+                <p>Telugu, English, Hindi</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="journey" class="view">
+        <section class="pad">
+          <div class="wrap">
+            <p class="k rv">Journey</p>
+            <h2 class="serif rv">How it’s gone so far</h2>
+            <div class="tl" id="tl">
+              <span class="prog"></span>
+              <div class="ev rv">
+                <small>2024</small>
+                <h3>Started B.Tech at MLRITM</h3>
+                <p>
+                  Began mechanical engineering and took on the role of class representative for the
+                  department.
+                </p>
+              </div>
+              <div class="ev rv">
+                <small>2025</small>
+                <h3>Teams, ventures and a first concept</h3>
+                <p>
+                  Led student engineering teams for SAE/BAJA and the Smart India Hackathon, started Zennova
+                  Esports and Zen Biomedical, and sketched an earthquake-resistant IoT dialysis unit.
+                </p>
+              </div>
+              <div class="ev rv">
+                <small>January 2026</small>
+                <h3>Founded NOVELLEYX</h3>
+                <p>A small studio for web, AI automation and engineering work.</p>
+              </div>
+              <div class="ev rv">
+                <small>March – June 2026</small>
+                <h3>Hardware year</h3>
+                <p>
+                  A CAD model for a 150 kg flood rescue stretcher mat, then Novelleyx Guard, the accident
+                  alert prototype.
+                </p>
+              </div>
+              <div class="ev rv">
+                <small>July – October 2026</small>
+                <h3>Bigger builds</h3>
+                <p>
+                  The AI-powered SDG platform for my college, the PRE-FLO stormwater system, an Arduino vacuum
+                  cleaner and a visit to India Design Week.
+                </p>
+              </div>
+              <div class="ev rv">
+                <small>December 2026</small>
+                <h3>Shipping for real users</h3>
+                <p>
+                  A QR event and certificate system, and an email image engine for PRO SPA. Now looking for an
+                  internship where I can keep building.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="contact" class="view">
+        <section class="pad">
+          <div class="wrap">
+            <p class="k rv">Contact</p>
+            <h2 class="serif rv">Let’s talk</h2>
+            <p class="lead rv" style="text-shadow: none; margin-bottom: 10px">
+              If you have an internship, a project or just an idea, I’d like to hear about it. Pick whatever
+              is easiest.
+            </p>
+            <div class="ctas rv">
+              <a class="cta" href="mailto:abhinav.patta01@gmail.com?subject=Hello%20Abhinav"
+                ><i>↗</i><b>Email</b><span>abhinav.patta01@gmail.com</span></a
+              >
+              <a
+                class="cta"
+                href="https://wa.me/917075853225?text=Hi%20Abhinav%2C%20I%20saw%20your%20portfolio."
+                target="_blank"
+                rel="noopener"
+                ><i>↗</i><b>WhatsApp</b><span>+91 70758 53225</span></a
+              >
+              <a
+                class="cta"
+                href="https://www.instagram.com/patta_svs_abhinav?gwpx=MWpjMnZqaXBmeWVpcA=="
+                target="_blank"
+                rel="noopener"
+                ><i>↗</i><b>Instagram</b><span>@patta_svs_abhinav</span></a
+              >
+              <a class="cta" href="https://github.com/abhinavpatta01-stack" target="_blank" rel="noopener"
+                ><i>↗</i><b>GitHub</b><span>abhinavpatta01-stack</span></a
+              >
+              <a
+                class="cta"
+                href="https://discord.com/users/1294230149428023370"
+                target="_blank"
+                rel="noopener"
+                ><i>↗</i><b>Discord</b><span>Send me a message</span></a
+              >
+              <a
+                class="cta"
+                href="https://www.linkedin.com/in/patta-svs-abhinav/"
+                target="_blank"
+                rel="noopener"
+                ><i>↗</i><b>LinkedIn</b><span>patta-svs-abhinav</span></a
+              >
+            </div>
+            <p class="rv" style="color: var(--mute)">
+              Based in Hyderabad, India. Open to internships, on-site, hybrid or remote.
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div class="fab" id="fab">
+      <ul>
+        <li style="--i: 0"><a href="mailto:abhinav.patta01@gmail.com?subject=Hello%20Abhinav">Email</a></li>
+        <li style="--i: 1">
+          <a
+            href="https://wa.me/917075853225?text=Hi%20Abhinav%2C%20I%20saw%20your%20portfolio."
+            target="_blank"
+            rel="noopener"
+            >WhatsApp</a
+          >
+        </li>
+        <li style="--i: 2">
+          <a
+            href="https://www.instagram.com/patta_svs_abhinav?gwpx=MWpjMnZqaXBmeWVpcA=="
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+        </li>
+        <li style="--i: 3">
+          <a href="https://github.com/abhinavpatta01-stack" target="_blank" rel="noopener">GitHub</a>
+        </li>
+        <li style="--i: 4">
+          <a href="https://discord.com/users/1294230149428023370" target="_blank" rel="noopener">Discord</a>
+        </li>
+      </ul>
+      <button id="fabb" aria-expanded="false">Let’s talk</button>
+    </div>
+    <footer>
+      <div class="soc">
+        <a href="mailto:abhinav.patta01@gmail.com">Email</a
+        ><a href="https://wa.me/917075853225" target="_blank" rel="noopener">WhatsApp</a
+        ><a
+          href="https://www.instagram.com/patta_svs_abhinav?gwpx=MWpjMnZqaXBmeWVpcA=="
+          target="_blank"
+          rel="noopener"
+          >Instagram</a
+        ><a href="https://github.com/abhinavpatta01-stack" target="_blank" rel="noopener">GitHub</a
+        ><a href="https://discord.com/users/1294230149428023370" target="_blank" rel="noopener">Discord</a>
+      </div>
+      © 2026 Patta SVS Abhinav
+      <div class="tip">Tip: press 1 to 5 to switch pages</div>
+    </footer>
+
+    <script src="js/grainient.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
